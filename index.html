@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PathFinder Pro</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<nav>
+
+<div class="logo">
+
+PathFinder Pro
+
+</div>
+
+<ul>
+
+<li><a href="#home">Home</a></li>
+<li><a href="#finder">Route Finder</a></li>
+<li><a href="#about">About</a></li>
+
+</ul>
+
+</nav>
+
+
+
+<section class="hero" id="home">
+
+<h1>
+
+Find the Smartest Route Instantly
+
+</h1>
+
+<p>
+
+Shortest Path Finder using Dijkstra Algorithm
+
+</p>
+
+<a href="#finder">
+
+<button>
+
+Start Finding
+
+</button>
+
+</a>
+
+</section>
+
+
+
+<section class="dashboard" id="finder">
+
+<div class="card">
+
+<h2>Route Finder</h2>
+
+<select id="source">
+
+<option>A</option>
+<option>B</option>
+<option>C</option>
+<option>D</option>
+<option>E</option>
+<option>F</option>
+
+</select>
+
+
+<select id="destination">
+
+<option>A</option>
+<option>B</option>
+<option>C</option>
+<option>D</option>
+<option>E</option>
+<option>F</option>
+
+</select>
+
+<button onclick="findPath()">
+
+Find Shortest Route
+
+</button>
+
+</div>
+
+
+<div class="results">
+
+<div class="resultCard">
+
+<h3>Shortest Path</h3>
+
+<p id="path">
+
+-
+
+</p>
+
+</div>
+
+
+<div class="resultCard">
+
+<h3>Distance</h3>
+
+<p id="distance">
+
+-
+
+</p>
+
+</div>
+
+
+
+<div class="resultCard">
+
+<h3>Estimated Time</h3>
+
+<p id="time">
+
+-
+
+</p>
+
+</div>
+
+</div>
+
+
+
+<div class="graph-container">
+
+<h2>Route Visualization</h2>
+
+<svg width="700" height="350">
+
+<line id="AB" x1="100" y1="80" x2="250" y2="80"/>
+
+<line id="AC" x1="100" y1="80" x2="100" y2="220"/>
+
+<line id="BC" x1="250" y1="80" x2="100" y2="220"/>
+
+<line id="BD" x1="250" y1="80" x2="400" y2="150"/>
+
+<line id="CD" x1="100" y1="220" x2="400" y2="150"/>
+
+<line id="DE" x1="400" y1="150" x2="550" y2="80"/>
+
+<line id="DF" x1="400" y1="150" x2="550" y2="250"/>
+
+<circle class="node" id="A" cx="100" cy="80" r="25"/>
+<text x="95" y="85">A</text>
+
+<circle class="node" id="B" cx="250" cy="80" r="25"/>
+<text x="245" y="85">B</text>
+
+<circle class="node" id="C" cx="100" cy="220" r="25"/>
+<text x="95" y="225">C</text>
+
+<circle class="node" id="D" cx="400" cy="150" r="25"/>
+<text x="395" y="155">D</text>
+
+<circle class="node" id="E" cx="550" cy="80" r="25"/>
+<text x="545" y="85">E</text>
+
+<circle class="node" id="F" cx="550" cy="250" r="25"/>
+<text x="545" y="255">F</text>
+
+</svg>
+
+</div>
+
+</section>
+
+
+
+<section id="about">
+
+<div class="aboutCard">
+
+<h2>About Project</h2>
+
+<p>
+
+PathFinder Pro uses Dijkstra Algorithm to find the shortest path between locations represented as graph nodes.
+
+</p>
+
+<h3>Technologies</h3>
+
+<p>
+
+HTML • CSS • JavaScript
+
+</p>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
